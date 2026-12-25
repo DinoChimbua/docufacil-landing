@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://dinochimbua.github.io/docufacil-landing/sitemap.xml

@@ -1,0 +1,11 @@
+DOCU FÁCIL — ACTUALIZAÇÃO SEO
+
+1. No repositório docufacil-landing, substitua o index.html pelo deste pacote.
+2. Substitua também robots.txt e sitemap.xml pelos ficheiros deste pacote.
+3. Faça Commit changes na branch main.
+4. Aguarde a publicação do GitHub Pages.
+5. No Google Search Console, inspeccione https://dinochimbua.github.io/docufacil-landing/ e use Testar URL publicado.
+
+IMPORTANTE: a etiqueta google-site-verification foi mantida no index.html. Não a remova, pois é necessária para manter a verificação do Search Console.
+
+O sitemap inclui apenas o endereço da landing page, pois o sistema Docu Fácil está alojado noutro caminho e não deve ser incluído no sitemap deste site.
