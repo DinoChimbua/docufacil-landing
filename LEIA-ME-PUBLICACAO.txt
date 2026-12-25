@@ -1,0 +1,14 @@
+DOCU FÁCIL — PUBLICAÇÃO SEO
+
+Landing page: https://dinochimbua.github.io/docufacil-landing/
+Sistema: https://dinochimbua.github.io/docu---facil/
+
+1. No repositório que publica a landing page, coloque index.html, robots.txt e sitemap.xml na raiz.
+2. Renomeie landing_page_docu_facil.html para index.html.
+3. Faça Commit changes e aguarde o GitHub Pages.
+4. Teste https://dinochimbua.github.io/docufacil-landing/, https://dinochimbua.github.io/docufacil-landing/robots.txt e https://dinochimbua.github.io/docufacil-landing/sitemap.xml.
+5. No Google Search Console, adicione a propriedade de prefixo URL https://dinochimbua.github.io/docufacil-landing/, verifique-a e envie sitemap.xml.
+6. Use Inspeção de URL e solicite indexação.
+
+DOMÍNIO PRÓPRIO NO FUTURO
+Sim. Configure o domínio em GitHub > Settings > Pages > Custom domain e crie os registos DNS indicados pelo GitHub. Depois atualize a URL canónica, og:url e sitemap.xml para o novo domínio, verifique o novo domínio no Search Console e envie novamente o sitemap. Mantenha o endereço antigo ativo durante a transição.
