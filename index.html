@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123f78">
+<meta name="description" content="Docu Fácil — crie currículos, cartas de apresentação e documentos profissionais de forma simples e rápida.">
+<title>Docu Fácil | Os seus documentos, sem complicações</title>
+<style>
+:root{
+  --navy:#123f78; --navy2:#0b2e5b; --blue:#2877c7; --pale:#eaf3fc;
+  --orange:#f5a623; --ink:#172b45; --muted:#63748a; --white:#fff;
+  --line:#e3ebf4; --shadow:0 22px 60px rgba(18,63,120,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:850;color:var(--navy);font-size:1.35rem;letter-spacing:-.6px}
+.logo{width:48px;height:48px;flex:none}
+.links{display:flex;align-items:center;gap:28px;color:#52657d;font-size:.94rem;font-weight:650}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:13px;font-weight:750;border:1px solid transparent;transition:.2s;cursor:pointer}
+.btn-primary{background:var(--navy);color:white;box-shadow:0 8px 20px rgba(18,63,120,.18)}
+.btn-primary:hover{background:var(--navy2);transform:translateY(-2px)}
+.btn-light{background:white;color:var(--navy);border-color:#d8e5f2}
+.btn-light:hover{border-color:var(--blue);transform:translateY(-2px)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#f4f8fd 0%,#e8f2fc 58%,#f8fbff 100%);padding:82px 0 76px}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero:before{width:430px;height:430px;background:rgba(40,119,199,.07);right:-130px;top:-190px}
+.hero:after{width:260px;height:260px;background:rgba(245,166,35,.10);right:20%;bottom:-190px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:58px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #dce9f6;border-radius:99px;padding:7px 13px;color:var(--navy);font-weight:750;font-size:.82rem}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+h1{font-size:clamp(2.65rem,5.2vw,4.55rem);line-height:1.06;letter-spacing:-2.5px;color:var(--navy2);margin:22px 0}
+h1 span{color:var(--blue)}
+.lead{font-size:1.15rem;max-width:590px;color:#586d85;margin:0 0 29px}
+.actions{display:flex;flex-wrap:wrap;gap:13px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:#63748a;font-size:.9rem;font-weight:650}
+.trust span{display:flex;align-items:center;gap:7px}
+.check{color:#18865b;font-weight:900}
+.mockup{background:#fff;border:1px solid #e0eaf4;border-radius:25px;padding:22px;box-shadow:var(--shadow);transform:rotate(1deg)}
+.mock-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+.mock-brand{font-weight:850;color:var(--navy);display:flex;align-items:center;gap:9px}
+.mini-logo{width:30px;height:30px}
+.pill{font-size:.72rem;font-weight:750;color:#14734f;background:#e7f7ef;padding:6px 10px;border-radius:99px}
+.doc{border:1px solid #e7edf4;border-radius:15px;padding:20px;background:#fcfdff}
+.doc-title{font-weight:850;color:var(--navy);font-size:1.15rem}
+.doc-sub{font-size:.8rem;color:#8291a3;margin:2px 0 17px}
+.line{height:8px;border-radius:8px;background:#e9eff6;margin:10px 0}
+.line.w80{width:80%}.line.w60{width:60%}.line.w92{width:92%}.line.w45{width:45%}
+.doc-label{font-size:.72rem;font-weight:800;color:#536982;margin-top:17px}
+.doc-foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}
+.doc-foot strong{color:var(--navy);font-size:.85rem}
+section{padding:78px 0}
+.section-head{text-align:center;max-width:690px;margin:0 auto 42px}
+.kicker{color:var(--blue);font-weight:850;text-transform:uppercase;letter-spacing:1.5px;font-size:.76rem}
+h2{font-size:clamp(2rem,3.5vw,2.8rem);line-height:1.15;letter-spacing:-1.2px;color:var(--navy2);margin:10px 0 13px}
+.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:27px;border:1px solid var(--line);border-radius:19px;background:#fff;box-shadow:0 8px 28px rgba(20,55,95,.045)}
+.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--pale);color:var(--navy);font-size:1.4rem;margin-bottom:18px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.how{background:#f6f9fd}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:white;border:1px solid var(--line);border-radius:18px;padding:25px}
+.num{width:36px;height:36px;border-radius:11px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:850;margin-bottom:17px}
+.step h3{margin:0 0 7px;color:var(--navy)}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+.cta{background:linear-gradient(120deg,var(--navy2),var(--navy));color:white;border-radius:26px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:30px;overflow:hidden;position:relative}
+.cta h2{color:white;margin:0 0 10px}
+.cta p{color:#d5e4f5;margin:0;max-width:570px}
+.cta .btn{background:var(--orange);color:#1c2d42}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-box{border:1px solid var(--line);border-radius:18px;padding:25px}
+.contact-box h3{margin:0 0 14px;color:var(--navy)}
+.contact-item{display:flex;align-items:center;gap:12px;padding:9px 0;color:#53677f;overflow-wrap:anywhere}
+.contact-item b{color:var(--ink)}
+footer{background:#0b2e5b;color:#d9e7f6;padding:28px 0}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:.88rem}
+.footer-brand{display:flex;align-items:center;gap:10px;font-weight:800;color:white}
+footer .logo{width:34px;height:34px}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#20b96b;color:white;padding:13px 18px;border-radius:99px;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:38px}.mockup{max-width:520px;width:100%;margin:auto}.links{gap:14px}.cards,.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nav{height:70px}.links a:not(.btn){display:none}.links{gap:0}.links .btn{padding:10px 13px;font-size:.85rem}.hero{padding:58px 0}.hero-grid{gap:34px}h1{letter-spacing:-1.6px}.lead{font-size:1.03rem}.trust{gap:12px}.cards,.steps,.contact-grid{grid-template-columns:1fr}section{padding:60px 0}.cta{padding:30px 24px;display:block}.cta .btn{margin-top:22px}.footer{flex-direction:column;text-align:center}.wa-float{right:12px;bottom:12px;font-size:.88rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Docu Fácil - início">
+      <svg class="logo" viewBox="0 0 100 100" role="img" aria-label="Logótipo Docu Fácil">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123f78"/><stop offset="1" stop-color="#2877c7"/></linearGradient></defs>
+        <rect x="3" y="3" width="94" height="94" rx="25" fill="url(#g)"/>
+        <text x="50" y="69" text-anchor="middle" font-family="Arial,sans-serif" font-size="59" font-weight="800" fill="#f5a623">D</text>
+      </svg>
+      <span>Docu Fácil</span>
+    </a>
+    <nav class="links" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#contactos">Contactos</a>
+      <a class="btn btn-light" href="https://dinochimbua.github.io/docu---facil/" target="_blank" rel="noopener">Aceder ao sistema ↗</a>
+      <a class="btn btn-primary" href="https://wa.me/message/AJF7OQ3QYRVSK1" target="_blank" rel="noopener">Fale connosco</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Documentos profissionais, de forma simples</div>
+      <h1>As suas ideias.<br><span>Documentos impecáveis.</span></h1>
+      <p class="lead">Crie currículos, cartas de apresentação e documentos profissionais com facilidade. Poupe tempo, organize a sua informação e apresente-se com confiança.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://dinochimbua.github.io/docu---facil/" target="_blank" rel="noopener">Aceder ao Docu Fácil <span aria-hidden="true">→</span></a>
+        <a class="btn btn-light" href="#servicos">Conhecer os serviços</a>
+      </div>
+      <div class="trust">
+        <span><b class="check">✓</b> Fácil de utilizar</span>
+        <span><b class="check">✓</b> Modelos profissionais</span>
+        <span><b class="check">✓</b> Pronto para PDF</span>
+      </div>
+    </div>
+    <div class="mockup" aria-label="Exemplo ilustrativo de documento profissional">
+      <div class="mock-top"><div class="mock-brand">
+        <svg class="mini-logo" viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="25" fill="#123f78"/><text x="50" y="69" text-anchor="middle" font-family="Arial" font-size="59" font-weight="800" fill="#f5a623">D</text></svg>
+        Docu Fácil</div><span class="pill">MODELO PROFISSIONAL</span></div>
+      <div class="doc">
+        <div class="doc-title">Currículo Vitae</div><div class="doc-sub">Apresente o seu percurso com clareza</div>
+        <div class="line w80"></div><div class="line w60"></div>
+        <div class="doc-label">PERFIL PROFISSIONAL</div><div class="line w92"></div><div class="line w80"></div>
+        <div class="doc-label">FORMAÇÃO ACADÉMICA</div><div class="line w80"></div><div class="line w45"></div>
+        <div class="doc-label">EXPERIÊNCIA PROFISSIONAL</div><div class="line w92"></div><div class="line w60"></div>
+        <div class="doc-foot"><strong>O seu talento merece destaque.</strong><span>✦</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">O que pode fazer</div><h2>Tudo o que precisa para se apresentar melhor</h2><p>Ferramentas práticas para preparar documentos claros, organizados e com uma apresentação cuidada.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">▤</div><h3>Currículos profissionais</h3><p>Crie um CV organizado, com os seus dados, formação, experiência e competências.</p></article>
+      <article class="card"><div class="icon">✉</div><h3>Cartas de apresentação</h3><p>Prepare cartas adequadas a candidaturas de emprego e oportunidades profissionais.</p></article>
+      <article class="card"><div class="icon">✦</div><h3>Melhoria de textos com IA</h3><p>Melhore a ortografia, a gramática e a clareza dos seus textos com apoio de inteligência artificial.</p></article>
+      <article class="card"><div class="icon">▧</div><h3>Documentos em PDF</h3><p>Prepare os seus documentos para descarregar e partilhar em formato PDF.</p></article>
+      <article class="card"><div class="icon">▣</div><h3>Modelos profissionais</h3><p>Escolha apresentações cuidadas para destacar a sua informação de forma simples.</p></article>
+      <article class="card"><div class="icon">◷</div><h3>Mais praticidade</h3><p>Organize os seus documentos num só lugar e trabalhe ao seu ritmo.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como-funciona">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Simples e intuitivo</div><h2>Comece em três passos</h2><p>Do primeiro dado ao documento pronto, sem complicações.</p></div>
+    <div class="steps">
+      <article class="step"><div class="num">1</div><h3>Escolha o documento</h3><p>Selecione o currículo, a carta ou o tipo de documento que pretende criar.</p></article>
+      <article class="step"><div class="num">2</div><h3>Preencha os seus dados</h3><p>Introduza a sua informação e organize o conteúdo nos campos disponíveis.</p></article>
+      <article class="step"><div class="num">3</div><h3>Prepare o seu PDF</h3><p>Revise o resultado e siga as opções apresentadas para obter o documento final.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div><h2>O próximo passo da sua carreira começa aqui.</h2><p>Crie documentos que comunicam profissionalismo e ajudam a valorizar o seu percurso.</p></div>
+      <a class="btn" href="https://dinochimbua.github.io/docu---facil/" target="_blank" rel="noopener">Entrar no sistema →</a>
+    </div>
+  </div>
+</section>
+
+<section id="contactos">
+  <div class="wrap">
+    <div class="section-head"><div class="kicker">Estamos disponíveis</div><h2>Fale com a nossa equipa</h2><p>Tem dúvidas ou precisa de apoio? Entre em contacto connosco.</p></div>
+    <div class="contact-grid">
+      <div class="contact-box"><h3>Contactos</h3>
+        <a class="contact-item" href="https://wa.me/message/AJF7OQ3QYRVSK1" target="_blank" rel="noopener"><span>🟢</span><span><b>WhatsApp</b><br>Enviar mensagem</span></a>
+        <a class="contact-item" href="tel:+258849143755"><span>☎</span><span><b>Telefone</b><br>+258 84 914 3755</span></a>
+        <a class="contact-item" href="mailto:bluestaralliance68@gmail.com"><span>✉</span><span><b>Email</b><br>bluestaralliance68@gmail.com</span></a>
+      </div>
+      <div class="contact-box"><h3>Docu Fácil</h3><p style="color:#63748a;margin:0 0 15px">Uma solução prática para criar e preparar documentos profissionais. Aceda à plataforma e comece a preparar os seus documentos.</p><a class="btn btn-primary" href="https://dinochimbua.github.io/docu---facil/" target="_blank" rel="noopener">Abrir o sistema Docu Fácil →</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap footer">
+  <div class="footer-brand">
+    <svg class="logo" viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="25" fill="#2877c7"/><text x="50" y="69" text-anchor="middle" font-family="Arial" font-size="59" font-weight="800" fill="#f5a623">D</text></svg>
+    <span>Docu Fácil</span>
+  </div>
+  <span>© <span id="year"></span> Docu Fácil. Todos os direitos reservados.</span>
+  <span>Uma solução da Blue Star Alliance</span>
+</div></footer>
+<a class="wa-float" href="https://wa.me/message/AJF7OQ3QYRVSK1" target="_blank" rel="noopener" aria-label="Contactar pelo WhatsApp">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
